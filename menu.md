@@ -19,7 +19,7 @@
     "data":                     //JSON배열로 조회한 메뉴들
     [
         {
-            "class" : "burger", //burger, set, macmorning, side
+            "class" : "burger", //burger, set, mac, side
             "name" : "~",
             "img" : "https://~",
             "calorie" : "~", 
