@@ -15,7 +15,7 @@
 {
     "status": 200,
     "success": true,
-    "message": "회원가입 성공",
+    "message": "쿠폰 조회 성공",
     "data":       //(변수)가변데이터
     [
         {
