@@ -23,21 +23,21 @@
         [
             {
                 "name" : "빅맥",
-                "cost_original" : "",
-                "cost_discount" : "",
-                "pst" : "",
+                "price_original" : "",
+                "price_discount" : "",
+                "discount_pst" : "",
             },
             {
                 "name" : "1955버거",
-                "cost_original" : "",
-                "cost_discount" : "",
-                "pst" : "",
+                "price_original" : "",
+                "price_discount" : "",
+                "discount_pst" : "",
             },
             {
                 "name" : "상하이",
-                "cost_original" : "",
-                "cost_discount" : "",
-                "pst" : "",
+                "price_original" : "",
+                "price_discount" : "",
+                "discount_pst" : "",
             }
         ],
         "text1" : val_text1, // (변수)가변데이터
