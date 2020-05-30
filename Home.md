@@ -19,24 +19,24 @@
         "title1" : val_title, // (변수)가변데이터
         "title2" : "지금 바로 할인쿠폰",
         "title2_img" : "https://",
-        "banner1" :           // (변수)가변데이터
+        "banner1" :
         [
             {
                 "name" : "빅맥",
                 "cost_original" : "",
-                "cost_adopt" : "",
+                "cost_discount" : "",
                 "pst" : "",
             },
             {
                 "name" : "1955버거",
                 "cost_original" : "",
-                "cost_adopt" : "",
+                "cost_discount" : "",
                 "pst" : "",
             },
             {
                 "name" : "상하이",
                 "cost_original" : "",
-                "cost_adopt" : "",
+                "cost_discount" : "",
                 "pst" : "",
             }
         ],
@@ -49,7 +49,7 @@
             "special" : "https://~"
         },
         "text3" : val_text2, // (변수)가변데이터
-        "banner2" :          // (변수)가변데이터
+        "banner2" :
         [
             {
                 "text" : "허니 크림치즈 상하이버거 출시!",
