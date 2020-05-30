@@ -21,10 +21,10 @@
         {
             "class" : "burger" // burger, set, macmorning, side
             "name" : "에그 불고기 버거",
-            "cost" : "1000",
+            "price" : "1000",
             "img" : "https://~",
             "expiration_data ": "~",
-            "pst" : ""
+            "discount_pst" : ""
         },
         {
            //위와동일
