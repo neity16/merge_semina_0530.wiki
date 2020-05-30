@@ -19,7 +19,7 @@
     "data":       //(변수)가변데이터
     [
         {
-            "class" : "burger" // burger, set, macmorning, side
+            "class" : "burger" // burger, set, mac, side
             "name" : "에그 불고기 버거",
             "price" : "1000",
             "img" : "https://~",
