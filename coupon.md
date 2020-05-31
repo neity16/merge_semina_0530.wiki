@@ -13,22 +13,37 @@
 ### < Success >
 ```json
 {
-    "status": 200,
+   "status": 200,
     "success": true,
     "message": "쿠폰 조회 성공",
-    "data":       //(변수)가변데이터
-    [
+    "data": [
         {
-            "class" : "burger" // burger, set, mac, side
-            "name" : "에그 불고기 버거",
-            "price" : "1000",
-            "img" : "https://~",
-            "expiration_data ": "~",
-            "discount_pst" : ""
+            "class": "burger",
+            "name": "허니크림치즈상하이버거",
+            "price": 5500,
+            "img": "https://www.mcdonalds.co.kr/upload/product/pcList/1587529480803.png",
+            "discount_pst": 10,
+            "expiration_date": "2020/05/27",
+            "price_discount": 4950
         },
         {
-           //위와동일
+            "class": "burger",
+            "name": "빅맥",
+            "price": 5200,
+            "img": "https://www.mcdonalds.co.kr/upload/product/pcList/1583727841393.png",
+            "discount_pst": 8,
+            "expiration_date": "2020/05/25",
+            "price_discount": 4784
         },
+        {
+            "class": "dessert",
+            "name": "오레오맥플러리",
+            "price": 3200,
+            "img": "https://www.mcdonalds.co.kr/uploadFolder/product/prol_201905140116054120.png",
+            "discount_pst": 20,
+            "expiration_date": "2020/05/29",
+            "price_discount": 2560
+        }
     ]
 }
 ```
@@ -36,8 +51,7 @@
 #### ㅤ
 ### < Fail >
 
-- 아이디 중복
-
+- 내부서버 오류
 ```json
 {
     "status": 500,
@@ -45,7 +59,6 @@
     "message": "내부 서버 오류"
 }
 ```
-
 
 - 데이터 누락 
 ```json
