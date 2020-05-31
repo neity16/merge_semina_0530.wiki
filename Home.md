@@ -11,7 +11,7 @@
 ### < Success >
 ```json
 {
-   "status": 200,
+    "status": 200,
     "success": true,
     "message": "홈 조회 성공",
     "data": {
@@ -61,7 +61,7 @@
         "myvoice_img": "https://postfiles.pstatic.net/MjAyMDA1MzFfMjUw/MDAxNTkwOTE2OTM5Njc3.r6M6YbHrUD8EFeOD3QsLZ-4zg6yLbCJEPzp4iQMjnI8g.8nbPYT7emEXTWdZUYtn1rx-izBOJax1DkglrjMSallEg.PNG.wjddnr972/myvoice.png?type=w773",
         "qna_img": "https://postfiles.pstatic.net/MjAyMDA1MzFfMjAw/MDAxNTkwOTE2OTQyNjYx.teEiWjpfUJdihn4XQIDUQWnRgjWJXqviesKIz5izn80g.-s1T4U6QUWNZZHQBoiN9xu7PVm93ZBWpBSvwyQMHSiQg.PNG.wjddnr972/qna.png?type=w773"
     }
-  }
+}
 ```
 ### < Fail >
 
