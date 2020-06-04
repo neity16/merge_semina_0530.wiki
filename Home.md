@@ -15,7 +15,7 @@
     "success": true,
     "message": "홈 조회 성공",
     "data": {
-        "title1": "val_title1",
+        "title1": "맥날 맥날먹고싶다구~~",
         "title2": "지금 바로 할인쿠폰",
         "banner1": [
             {
@@ -34,14 +34,14 @@
                 "discount_pst": 10
             }
         ],
-        "text1": "val_text1",
+        "text1": "저는 개인적으로 1955버거를 제일 좋아합니다ㅎㅎ",
         "text2": "오늘의 메뉴는 무엇인가요?",
         "img": {
             "beef": "https://postfiles.pstatic.net/MjAyMDA1MzFfMTA3/MDAxNTkwOTE2OTA5ODI4.Qwz-HIfIvPvmKxIdD_ViJ3kKXvdWdCr6yq2TWgLnGfkg.FzN_BckRafgqOU2T9FDelrEDWrvhqRdfhsIlVPcJPMwg.PNG.wjddnr972/beef.png?type=w773",
             "chicken": "https://postfiles.pstatic.net/MjAyMDA1MzFfMTY3/MDAxNTkwOTE2OTE0NzI5.pf-mai_ersM0NWMz72r8IsS1W6OUkenww5EqPk2y1h0g.dhBiRylD1U-3fFQ6w13WDDkvlxxVs7aVjLUDnrpSeA0g.PNG.wjddnr972/chicken.png?type=w773",
             "special": "https://postfiles.pstatic.net/MjAyMDA1MzFfMjY1/MDAxNTkwOTE2OTQ1MTE2.kZCv786iVS73NPhqNRU-j7Glk3VsROaqz2-TnRtWQjgg.aObdtpNJNZJufjzeE9BjxpVi63orTEdF2M180Ytd8E4g.PNG.wjddnr972/special.png?type=w773"
         },
-        "text3": "val_text2",
+        "text3": "5월 맥날 소식!!",
         "banner2": [
             {
                 "text": "허니 크림치즈 상하이버거 출시!",
